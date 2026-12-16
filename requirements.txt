@@ -1,0 +1,7 @@
+datasets
+huggingface_hub
+pandas
+numpy
+matplotlib
+seaborn
+scipy
